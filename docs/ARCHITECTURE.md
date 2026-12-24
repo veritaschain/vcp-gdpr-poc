@@ -267,7 +267,7 @@ Where:
 |-------------|----------------|
 | GDPR Art. 17 | Crypto-shredding via key destruction |
 | MiFID II Art. 16(7) | Hash chain preserved post-erasure |
-| MiFID II RTS 25 | Microsecond timestamps, clock sync status |
+| Delegated Reg. (EU) 2025/1155 (formerly MiFID II RTS 25) | Microsecond timestamp field and clock sync status field. The Regulation asks for 0.1 µs granularity for high-frequency algorithmic trading |
 | EU AI Act Art. 12 | Automatic event capture |
 | EDPB 02/2025 | Cryptographic erasure architecture |
 
