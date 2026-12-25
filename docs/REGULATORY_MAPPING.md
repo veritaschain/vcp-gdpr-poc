@@ -113,6 +113,14 @@ assert len(chain) > 0  # Records preserved
 
 #### RTS 25 - Clock Synchronization
 
+> **Note (25 December 2026).** RTS 25 (Delegated Regulation (EU) 2017/574) was repealed
+> with effect from 2 March 2026. EU business-clock synchronisation is now set by
+> [Delegated Regulation (EU) 2025/1155](https://eur-lex.europa.eu/eli/reg_del/2025/1155/oj),
+> Articles 11–16 and Annex IV. For high-frequency algorithmic trading, Annex IV asks
+> for a timestamp granularity of 0.1 µs or better, where RTS 25 asked for 1 µs. The
+> heading and table below are kept as written for VCP v1.1. They describe fields
+> that an event carries, not measured clock accuracy.
+
 | Requirement | VCP Implementation | Field |
 |-------------|-------------------|-------|
 | Microsecond precision for HFT | `timestamp_precision: "MICROSECOND"` | Header |
@@ -190,7 +198,7 @@ EDPB Recommended Pattern:          VCP Implementation:
 | GDPR | 17 | Right to erasure | Crypto-shredding | `test_execute_erasure` |
 | GDPR | 17 | Erasure proof | Certificate | `test_certificate_structure` |
 | MiFID II | 16(7) | 5-7 year retention | Hash chain preservation | `test_chain_integrity_after_erasure` |
-| MiFID II | RTS 25 | Microsecond precision | Timestamp fields | `test_clock_sync_statuses` |
+| MiFIR | Delegated Reg. (EU) 2025/1155 (formerly MiFID II RTS 25) | Timestamp granularity and clock-sync status | Timestamp fields (microsecond; see note above) | `test_clock_sync_statuses` |
 | EU AI Act | 12 | Automatic logging | Event capture | `test_create_event_basic` |
 | EDPB | 02/2025 | Key destruction | KMS destroy | `test_destroy_key` |
 
